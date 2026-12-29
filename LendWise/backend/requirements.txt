@@ -1,1 +1,6 @@
 # Python dependencies for LendWise backend
+fastapi>=0.170.1
+pydantic>=2.14.4
+uvicorn>=0.58.0
+httpx>=0.29.0
+pytest>=9.2.0

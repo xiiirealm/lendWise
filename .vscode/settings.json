@@ -1,0 +1,10 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/LendWise/backend"
+  ],
+  "basedpyright.analysis.extraPaths": [
+    "${workspaceFolder}/LendWise/backend"
+  ],
+  "python.terminal.activateEnvironment": true
+}

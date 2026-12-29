@@ -1,0 +1,1 @@
+"""LendWise backend application package."""
